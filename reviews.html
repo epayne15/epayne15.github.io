@@ -52,9 +52,58 @@
                 </div>
             </article>
         </div>
+        <section>
+            <h2>Greater Los Angeles sample reviews</h2>
+            <div class="featured-grid">
+                <article class="review-card" id="sofi-review">
+                    <img src="assets/sofi.jpg" alt="SoFi Stadium exterior across the lake" width="680" height="510">
+                    <div class="card-body">
+                        <p class="category">Inglewood, CA</p>
+                        <h3>SoFi Stadium</h3>
+                        <p>Football or stadium concert</p>
+                        <p>Check parking reservations and your assigned gate. Check concession menus, prices and payment options before attending.</p>
+                        <p>Fictional example: planning ahead helped the attendee budget for food and drinks.</p>
+                        <a href="https://www.sofistadium.com/">Official venue website</a>
+                    </div>
+                </article>
+                <article class="review-card" id="crypto-review">
+                    <img src="assets/crypto-arena.jpg" alt="Exterior of Crypto.com Arena in Los Angeles" width="680" height="510">
+                    <div class="card-body">
+                        <p class="category">Los Angeles, CA</p>
+                        <h3>Crypto.com Arena</h3>
+                        <p>Basketball or arena concert</p>
+                        <p>Compare transit options and seating sections. Check concession menus, prices and payment options before attending.</p>
+                        <p>Fictional example: planning ahead helped the attendee budget for food and drinks.</p>
+                        <a href="https://www.cryptoarena.com/">Official venue website</a>
+                    </div>
+                </article>
+                <article class="review-card" id="bowl-review">
+                    <img src="assets/hollywood-bowl.jpg" alt="Hollywood Bowl stage and audience seating" width="1200" height="1200">
+                    <div class="card-body">
+                        <p class="category">Los Angeles, CA</p>
+                        <h3>Hollywood Bowl</h3>
+                        <p>Outdoor concert</p>
+                        <p>Check shuttle options and event-specific picnic rules. Check concession menus, prices and payment options before attending.</p>
+                        <p>Fictional example: planning ahead helped the attendee budget for food and drinks.</p>
+                        <a href="https://www.hollywoodbowl.com/">Official venue website</a>
+                    </div>
+                </article>
+                <article class="review-card" id="kia-forum-review">
+                    <img src="assets/kia-forum.jpg" alt="Kia Forum exterior illuminated at night" width="680" height="357">
+                    <div class="card-body">
+                        <p class="category">Inglewood, CA</p>
+                        <h3>Kia Forum</h3>
+                        <p>Indoor concert</p>
+                        <p>Check parking, seating, bag restrictions and accepted payment methods before arriving. Budget for food, drinks and merchandise.</p>
+                        <p>Fictional example: arriving early gave the attendee time to locate their seats and visit the concession stands.</p>
+                        <a href="https://thekiaforum.com/">Official venue website</a>
+                    </div>
+                </article>
+            </div>
+        </section>
         <section id="review-form">
             <h2>Submit an event review</h2>
-            <p>Classroom demonstration: after submitting, you will see a confirmation page. Reviews are not saved or sent.</p>
+            <p>Use fictional information only. Classroom demonstration: after submitting, you will see a confirmation page. Reviews are not saved or sent.</p>
             <form action="confirmation.html" method="get">
                 <label for="event">Event name</label>
                 <input id="event" name="event" required type="text" class="form-control">
@@ -78,6 +127,9 @@
                     <label><input name="topic" type="checkbox" value="parking"/> Parking</label>
                     <label><input name="topic" type="checkbox" value="seating"/> Seating</label>
                     <label><input name="topic" type="checkbox" value="accessibility"/> Accessibility</label>
+                    <label><input name="topic" type="checkbox" value="concessions"> Concessions</label>
+                    <label><input name="topic" type="checkbox" value="bags"> Bag policy</label>
+                    <label><input name="topic" type="checkbox" value="payment"> Payment options</label>
                 </fieldset>
                 <label for="review">Your review</label>
                 <textarea id="review" name="review" rows="5" required class="form-control"></textarea>
