@@ -104,7 +104,8 @@
         <section id="review-form">
             <h2>Submit an event review</h2>
             <p>Use fictional information only. Classroom demonstration: reviews are not saved or sent.</p>
-            <form action="#" method="get">
+            <form action="#" method="get"
+                  onsubmit="alert('Thank you for completing your review! This is a class demonstration; your review has not been saved.'); this.reset(); return false;">
                 <label for="event">Event name</label>
                 <input id="event" name="event" required type="text" class="form-control">
                 <label for="type">Event type</label>
